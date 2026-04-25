@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/lww54200/ai-agent-autonomy-levels-dataset/schema.json",
+  "title": "AI Agent Autonomy Level Entry",
+  "type": "object",
+  "required": ["id", "level", "name", "summary", "capabilities", "human_control", "financial_authority", "tool_authority", "risk_profile", "example_systems", "recommended_controls"],
+  "properties": {
+    "id": {"type": "string"},
+    "level": {"type": "integer", "minimum": 0, "maximum": 5},
+    "name": {"type": "string"},
+    "summary": {"type": "string"},
+    "capabilities": {"type": "array", "items": {"type": "string"}},
+    "human_control": {"type": "string"},
+    "financial_authority": {"type": "string"},
+    "tool_authority": {"type": "string"},
+    "risk_profile": {"type": "string"},
+    "example_systems": {"type": "array", "items": {"type": "string"}},
+    "recommended_controls": {"type": "array", "items": {"type": "string"}},
+    "evaluation_questions": {"type": "array", "items": {"type": "string"}}
+  }
+}
